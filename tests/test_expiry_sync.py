@@ -64,6 +64,22 @@ def fake_fetch(mcx=MCX, nse=NSE):
     return fetch
 
 
+
+# The tests must not depend on the live expiry_synced.json (the daily sync rewrites it and
+# drops past dates), so they read a fixed copy kept next to them.
+_SEED = os.path.join(os.path.dirname(os.path.abspath(__file__)), "seed_expiry_synced.json")
+_REAL_SYNCED = expiry.SYNCED_FILE
+
+
+def setUpModule():
+    expiry.SYNCED_FILE = _SEED
+    expiry._cache.clear()
+
+
+def tearDownModule():
+    expiry.SYNCED_FILE = _REAL_SYNCED
+    expiry._cache.clear()
+
 class Parse(unittest.TestCase):
     def rows(self):
         return sync.parse(MCX + NSE, TODAY)
