@@ -12,6 +12,21 @@ import expiry  # noqa: E402
 import expiry_reminders as reminders  # noqa: E402
 from subscribers import Audience, SubscriberStore  # noqa: E402
 
+# The tests must not depend on the live expiry_synced.json (the daily sync rewrites it and
+# drops past dates), so they read a fixed copy kept next to them.
+_SEED = os.path.join(os.path.dirname(os.path.abspath(__file__)), "seed_expiry_synced.json")
+_REAL_SYNCED = expiry.SYNCED_FILE
+
+
+def setUpModule():
+    expiry.SYNCED_FILE = _SEED
+    expiry._cache.clear()
+
+
+def tearDownModule():
+    expiry.SYNCED_FILE = _REAL_SYNCED
+    expiry._cache.clear()
+
 KEY = "a-long-random-secret-key-123456"
 DATA = {"holiday_years": [2026],
         "nse_holidays": ["2026-11-10", "2026-11-24"], "mcx_holidays": ["2026-12-25"],
