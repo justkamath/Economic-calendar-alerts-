@@ -49,6 +49,11 @@
     "30m": false,
     "detected": true
   },
+  "AUD|RBA Gov Bullock Speaks|2026-12-01T08:15:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
   "AUD|S&P Global Composite PMI|2026-12-02T22:00:00+00:00": {
     "1h": false,
     "30m": false,
@@ -65,6 +70,16 @@
     "detected": true
   },
   "AUD|Trimmed Mean CPI m/m|2026-11-25T00:30:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "All|OPEC Meetings|2026-11-29T11:15:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "All|OPEC-JMMC Meetings|2026-11-29T10:15:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -189,6 +204,11 @@
     "30m": false,
     "detected": true
   },
+  "EUR|CPI Flash Estimate y/y|2026-12-01T10:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
   "EUR|CPI m/m|2026-11-30T13:00:00+00:00": {
     "1h": false,
     "30m": false,
@@ -205,6 +225,11 @@
     "detected": true
   },
   "EUR|CPI y/y|2026-12-01T10:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "EUR|Core CPI Flash Estimate y/y|2026-12-01T10:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -310,6 +335,11 @@
     "detected": true
   },
   "EUR|German Flash Services PMI|2026-11-23T08:30:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "EUR|German Prelim CPI m/m|2026-11-30T07:29:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -495,6 +525,11 @@
     "detected": true
   },
   "JPY|10-Year JGB Auction|2026-12-03T03:35:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "JPY|BOJ Gov Ueda Speaks|2026-11-30T01:05:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -775,6 +810,16 @@
     "detected": true
   },
   "USD|Prelim GDP q/q|2026-11-25T13:30:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "USD|Prelim UoM Consumer Sentiment|2026-12-04T15:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "USD|Prelim UoM Inflation Expectations|2026-12-04T15:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
