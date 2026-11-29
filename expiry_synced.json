@@ -1,10 +1,16 @@
 {
- "synced_at": "2026-11-28T02:37:47.009790+00:00",
- "attempted_at": "2026-11-28T02:37:47.009790+00:00",
+ "synced_at": "2026-11-29T04:37:36.154827+00:00",
+ "attempted_at": "2026-11-29T04:37:36.154827+00:00",
  "source": "Upstox public instrument files",
  "expiries": [
   {
    "i": "gold",
+   "t": "Futures",
+   "d": "2026-11-30",
+   "listed": true
+  },
+  {
+   "i": "nsesilverm",
    "t": "Futures",
    "d": "2026-11-30",
    "listed": true
@@ -28,6 +34,12 @@
    "listed": true
   },
   {
+   "i": "nsesilver",
+   "t": "Options",
+   "d": "2026-12-01",
+   "listed": true
+  },
+  {
    "i": "sensex",
    "t": "Weekly options",
    "d": "2026-12-03",
@@ -41,6 +53,18 @@
   },
   {
    "i": "goldm",
+   "t": "Futures",
+   "d": "2026-12-04",
+   "listed": true
+  },
+  {
+   "i": "nsegold",
+   "t": "Futures",
+   "d": "2026-12-04",
+   "listed": true
+  },
+  {
+   "i": "nsesilver",
    "t": "Futures",
    "d": "2026-12-04",
    "listed": true
@@ -88,6 +112,12 @@
    "listed": true
   },
   {
+   "i": "nsegoldm",
+   "t": "Options",
+   "d": "2026-12-17",
+   "listed": true
+  },
+  {
    "i": "sensex",
    "t": "Weekly options",
    "d": "2026-12-17",
@@ -125,6 +155,12 @@
   },
   {
    "i": "natgas",
+   "t": "Options",
+   "d": "2026-12-23",
+   "listed": true
+  },
+  {
+   "i": "nsesilverm",
    "t": "Options",
    "d": "2026-12-23",
    "listed": true
@@ -196,6 +232,18 @@
    "listed": true
   },
   {
+   "i": "nsegold",
+   "t": "Options",
+   "d": "2026-12-29",
+   "listed": true
+  },
+  {
+   "i": "nsegoldm",
+   "t": "Futures",
+   "d": "2026-12-29",
+   "listed": true
+  },
+  {
    "i": "bankex",
    "t": "Monthly futures & options",
    "d": "2026-12-31",
@@ -214,6 +262,12 @@
    "listed": true
   },
   {
+   "i": "nsesilverm",
+   "t": "Futures",
+   "d": "2026-12-31",
+   "listed": true
+  },
+  {
    "i": "sensex",
    "t": "Monthly futures & options",
    "d": "2026-12-31",
@@ -227,6 +281,12 @@
   },
   {
    "i": "goldm",
+   "t": "Futures",
+   "d": "2027-01-05",
+   "listed": true
+  },
+  {
+   "i": "nsegold",
    "t": "Futures",
    "d": "2027-01-05",
    "listed": true
@@ -262,6 +322,12 @@
    "listed": true
   },
   {
+   "i": "nsegoldm",
+   "t": "Options",
+   "d": "2027-01-15",
+   "listed": true
+  },
+  {
    "i": "crude",
    "t": "Futures",
    "d": "2027-01-19",
@@ -287,6 +353,12 @@
   },
   {
    "i": "natgas",
+   "t": "Options",
+   "d": "2027-01-21",
+   "listed": true
+  },
+  {
+   "i": "nsesilverm",
    "t": "Options",
    "d": "2027-01-21",
    "listed": true
@@ -346,6 +418,12 @@
    "listed": true
   },
   {
+   "i": "nsegoldm",
+   "t": "Futures",
+   "d": "2027-01-27",
+   "listed": true
+  },
+  {
    "i": "bankex",
    "t": "Monthly futures & options",
    "d": "2027-01-28",
@@ -376,6 +454,18 @@
    "listed": true
   },
   {
+   "i": "nsegold",
+   "t": "Options",
+   "d": "2027-01-29",
+   "listed": true
+  },
+  {
+   "i": "nsesilverm",
+   "t": "Futures",
+   "d": "2027-01-29",
+   "listed": true
+  },
+  {
    "i": "silver",
    "t": "Futures",
    "d": "2027-01-29",
@@ -394,9 +484,21 @@
    "listed": true
   },
   {
+   "i": "nsegold",
+   "t": "Futures",
+   "d": "2027-02-05",
+   "listed": true
+  },
+  {
    "i": "nsecrude",
    "t": "Options",
    "d": "2027-02-10",
+   "listed": true
+  },
+  {
+   "i": "nsegoldm",
+   "t": "Options",
+   "d": "2027-02-15",
    "listed": true
   },
   {
@@ -438,6 +540,12 @@
   {
    "i": "nsecrude",
    "t": "Futures",
+   "d": "2027-02-19",
+   "listed": true
+  },
+  {
+   "i": "nsesilverm",
+   "t": "Options",
    "d": "2027-02-19",
    "listed": true
   },
@@ -490,6 +598,12 @@
    "listed": true
   },
   {
+   "i": "nsegoldm",
+   "t": "Futures",
+   "d": "2027-02-24",
+   "listed": true
+  },
+  {
    "i": "bankex",
    "t": "Monthly futures & options",
    "d": "2027-02-25",
@@ -514,6 +628,18 @@
    "listed": true
   },
   {
+   "i": "nsegold",
+   "t": "Options",
+   "d": "2027-02-26",
+   "listed": true
+  },
+  {
+   "i": "nsesilverm",
+   "t": "Futures",
+   "d": "2027-02-26",
+   "listed": true
+  },
+  {
    "i": "silver",
    "t": "Futures",
    "d": "2027-02-26",
@@ -532,7 +658,25 @@
    "listed": true
   },
   {
+   "i": "nsesilver",
+   "t": "Options",
+   "d": "2027-03-02",
+   "listed": true
+  },
+  {
    "i": "goldm",
+   "t": "Futures",
+   "d": "2027-03-05",
+   "listed": true
+  },
+  {
+   "i": "nsegold",
+   "t": "Futures",
+   "d": "2027-03-05",
+   "listed": true
+  },
+  {
+   "i": "nsesilver",
    "t": "Futures",
    "d": "2027-03-05",
    "listed": true
@@ -559,6 +703,12 @@
    "i": "nsecrude",
    "t": "Futures",
    "d": "2027-03-19",
+   "listed": true
+  },
+  {
+   "i": "nsesilverm",
+   "t": "Options",
+   "d": "2027-03-24",
    "listed": true
   },
   {
@@ -598,6 +748,12 @@
    "listed": true
   },
   {
+   "i": "nsegold",
+   "t": "Options",
+   "d": "2027-03-29",
+   "listed": true
+  },
+  {
    "i": "banknifty",
    "t": "Monthly futures & options",
    "d": "2027-03-30",
@@ -611,6 +767,12 @@
   },
   {
    "i": "gold",
+   "t": "Futures",
+   "d": "2027-03-31",
+   "listed": true
+  },
+  {
+   "i": "nsesilverm",
    "t": "Futures",
    "d": "2027-03-31",
    "listed": true
@@ -634,6 +796,12 @@
    "listed": true
   },
   {
+   "i": "nsegold",
+   "t": "Futures",
+   "d": "2027-04-05",
+   "listed": true
+  },
+  {
    "i": "crude",
    "t": "Futures",
    "d": "2027-04-19",
@@ -649,6 +817,12 @@
    "i": "nsecrude",
    "t": "Futures",
    "d": "2027-04-19",
+   "listed": true
+  },
+  {
+   "i": "nsesilverm",
+   "t": "Options",
+   "d": "2027-04-23",
    "listed": true
   },
   {
@@ -670,6 +844,12 @@
    "listed": true
   },
   {
+   "i": "nsegold",
+   "t": "Options",
+   "d": "2027-04-28",
+   "listed": true
+  },
+  {
    "i": "silver",
    "t": "Options",
    "d": "2027-04-28",
@@ -688,6 +868,12 @@
    "listed": true
   },
   {
+   "i": "nsesilverm",
+   "t": "Futures",
+   "d": "2027-04-30",
+   "listed": true
+  },
+  {
    "i": "silver",
    "t": "Futures",
    "d": "2027-04-30",
@@ -701,6 +887,18 @@
   },
   {
    "i": "goldm",
+   "t": "Futures",
+   "d": "2027-05-05",
+   "listed": true
+  },
+  {
+   "i": "nsegold",
+   "t": "Futures",
+   "d": "2027-05-05",
+   "listed": true
+  },
+  {
+   "i": "nsesilver",
    "t": "Futures",
    "d": "2027-05-05",
    "listed": true
@@ -727,6 +925,12 @@
    "i": "nsecrude",
    "t": "Futures",
    "d": "2027-05-19",
+   "listed": true
+  },
+  {
+   "i": "nsesilverm",
+   "t": "Options",
+   "d": "2027-05-24",
    "listed": true
   },
   {
@@ -760,7 +964,25 @@
    "listed": true
   },
   {
+   "i": "nsegold",
+   "t": "Options",
+   "d": "2027-05-28",
+   "listed": true
+  },
+  {
+   "i": "nsesilverm",
+   "t": "Futures",
+   "d": "2027-05-31",
+   "listed": true
+  },
+  {
    "i": "gold",
+   "t": "Futures",
+   "d": "2027-06-04",
+   "listed": true
+  },
+  {
+   "i": "nsegold",
    "t": "Futures",
    "d": "2027-06-04",
    "listed": true
@@ -778,6 +1000,12 @@
    "listed": true
   },
   {
+   "i": "nsesilverm",
+   "t": "Options",
+   "d": "2027-06-23",
+   "listed": true
+  },
+  {
    "i": "silverm",
    "t": "Options",
    "d": "2027-06-23",
@@ -787,6 +1015,12 @@
    "i": "sensex",
    "t": "Monthly futures & options",
    "d": "2027-06-24",
+   "listed": true
+  },
+  {
+   "i": "nsegold",
+   "t": "Options",
+   "d": "2027-06-28",
    "listed": true
   },
   {
@@ -814,6 +1048,12 @@
    "listed": true
   },
   {
+   "i": "nsesilverm",
+   "t": "Futures",
+   "d": "2027-06-30",
+   "listed": true
+  },
+  {
    "i": "silver",
    "t": "Futures",
    "d": "2027-06-30",
@@ -826,9 +1066,27 @@
    "listed": true
   },
   {
+   "i": "nsegold",
+   "t": "Futures",
+   "d": "2027-07-05",
+   "listed": true
+  },
+  {
+   "i": "nsesilver",
+   "t": "Futures",
+   "d": "2027-07-05",
+   "listed": true
+  },
+  {
    "i": "silver",
    "t": "Futures",
    "d": "2027-07-05",
+   "listed": true
+  },
+  {
+   "i": "nsesilverm",
+   "t": "Options",
+   "d": "2027-07-23",
    "listed": true
   },
   {
@@ -850,15 +1108,45 @@
    "listed": true
   },
   {
+   "i": "nsegold",
+   "t": "Options",
+   "d": "2027-07-29",
+   "listed": true
+  },
+  {
+   "i": "nsesilverm",
+   "t": "Futures",
+   "d": "2027-07-30",
+   "listed": true
+  },
+  {
    "i": "gold",
    "t": "Futures",
    "d": "2027-08-05",
    "listed": true
   },
   {
+   "i": "nsegold",
+   "t": "Futures",
+   "d": "2027-08-05",
+   "listed": true
+  },
+  {
+   "i": "nsesilverm",
+   "t": "Options",
+   "d": "2027-08-24",
+   "listed": true
+  },
+  {
    "i": "silverm",
    "t": "Options",
    "d": "2027-08-24",
+   "listed": true
+  },
+  {
+   "i": "nsegold",
+   "t": "Options",
+   "d": "2027-08-27",
    "listed": true
   },
   {
@@ -874,9 +1162,27 @@
    "listed": true
   },
   {
+   "i": "nsesilverm",
+   "t": "Futures",
+   "d": "2027-08-31",
+   "listed": true
+  },
+  {
    "i": "silverm",
    "t": "Futures",
    "d": "2027-08-31",
+   "listed": true
+  },
+  {
+   "i": "nsegold",
+   "t": "Futures",
+   "d": "2027-09-03",
+   "listed": true
+  },
+  {
+   "i": "nsesilver",
+   "t": "Futures",
+   "d": "2027-09-03",
    "listed": true
   },
   {
@@ -898,6 +1204,12 @@
    "listed": true
   },
   {
+   "i": "nsesilverm",
+   "t": "Options",
+   "d": "2027-09-23",
+   "listed": true
+  },
+  {
    "i": "banknifty",
    "t": "Monthly futures & options",
    "d": "2027-09-28",
@@ -916,6 +1228,18 @@
    "listed": true
   },
   {
+   "i": "nsegold",
+   "t": "Options",
+   "d": "2027-09-28",
+   "listed": true
+  },
+  {
+   "i": "nsesilverm",
+   "t": "Futures",
+   "d": "2027-09-30",
+   "listed": true
+  },
+  {
    "i": "sensex",
    "t": "Monthly futures & options",
    "d": "2027-09-30",
@@ -925,6 +1249,36 @@
    "i": "gold",
    "t": "Futures",
    "d": "2027-10-05",
+   "listed": true
+  },
+  {
+   "i": "nsegold",
+   "t": "Futures",
+   "d": "2027-10-05",
+   "listed": true
+  },
+  {
+   "i": "nsesilverm",
+   "t": "Options",
+   "d": "2027-10-22",
+   "listed": true
+  },
+  {
+   "i": "nsegold",
+   "t": "Options",
+   "d": "2027-10-29",
+   "listed": true
+  },
+  {
+   "i": "nsesilverm",
+   "t": "Futures",
+   "d": "2027-10-29",
+   "listed": true
+  },
+  {
+   "i": "nsegold",
+   "t": "Futures",
+   "d": "2027-11-05",
    "listed": true
   },
   {
