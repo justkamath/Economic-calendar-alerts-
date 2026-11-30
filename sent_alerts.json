@@ -589,21 +589,6 @@
     "30m": false,
     "detected": true
   },
-  "NZD|Core Retail Sales q/q|2026-11-22T21:45:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "NZD|Retail Sales q/q|2026-11-22T21:45:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "NZD|Retail Sales y/y|2026-11-22T21:45:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "USD|2-Year Note Auction|2026-11-23T18:00:00+00:00": {
     "1h": false,
     "30m": false,
@@ -869,9 +854,6 @@
     "30m": false,
     "detected": true
   },
-  "summary|daily|2026-11-23T00:00:00+00:00": {
-    "sent": true
-  },
   "summary|daily|2026-11-24T00:00:00+00:00": {
     "sent": true
   },
@@ -888,6 +870,9 @@
     "sent": true
   },
   "summary|daily|2026-11-29T00:00:00+00:00": {
+    "sent": true
+  },
+  "summary|daily|2026-11-30T00:00:00+00:00": {
     "sent": true
   }
 }
