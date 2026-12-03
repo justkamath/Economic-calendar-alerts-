@@ -474,6 +474,11 @@
     "30m": false,
     "detected": true
   },
+  "GBP|RICS House Price Balance|2026-12-10T00:01:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
   "GBP|S&P Global Construction PMI|2026-12-04T09:30:00+00:00": {
     "1h": false,
     "30m": false,
@@ -490,6 +495,11 @@
     "detected": true
   },
   "JPY|BOJ Gov Ueda Speaks|2026-11-30T01:05:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "JPY|BSI Large Manufacturing|2026-12-09T23:50:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -704,6 +714,21 @@
     "30m": false,
     "detected": true
   },
+  "USD|FOMC Economic Projections|2026-12-09T19:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "USD|FOMC Press Conference|2026-12-09T19:30:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "USD|FOMC Statement|2026-12-09T19:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
   "USD|Factory Orders m/m|2026-12-03T15:00:00+00:00": {
     "1h": false,
     "30m": false,
@@ -715,6 +740,11 @@
     "detected": true
   },
   "USD|Fed Governor Bowman Speech|2026-12-01T15:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "USD|Fed Interest Rate Decision|2026-12-09T19:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -849,9 +879,6 @@
     "30m": false,
     "detected": true
   },
-  "summary|daily|2026-11-26T00:00:00+00:00": {
-    "sent": true
-  },
   "summary|daily|2026-11-27T00:00:00+00:00": {
     "sent": true
   },
@@ -868,6 +895,9 @@
     "sent": true
   },
   "summary|daily|2026-12-02T00:00:00+00:00": {
+    "sent": true
+  },
+  "summary|daily|2026-12-03T00:00:00+00:00": {
     "sent": true
   }
 }

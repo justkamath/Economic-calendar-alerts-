@@ -1,6 +1,6 @@
 {
- "synced_at": "2026-12-01T19:57:55.674092+00:00",
- "attempted_at": "2026-12-01T19:57:55.674092+00:00",
+ "synced_at": "2026-12-03T04:51:12.224262+00:00",
+ "attempted_at": "2026-12-03T04:51:12.224262+00:00",
  "source": "Upstox public instrument files",
  "expiries": [
   {
@@ -246,6 +246,12 @@
   {
    "i": "goldm",
    "t": "Futures",
+   "d": "2027-01-05",
+   "listed": true
+  },
+  {
+   "i": "nifty",
+   "t": "Weekly options",
    "d": "2027-01-05",
    "listed": true
   },
@@ -827,6 +833,12 @@
   },
   {
    "i": "gold",
+   "t": "Options",
+   "d": "2027-04-30",
+   "listed": true
+  },
+  {
+   "i": "nsesilver",
    "t": "Options",
    "d": "2027-04-30",
    "listed": true
