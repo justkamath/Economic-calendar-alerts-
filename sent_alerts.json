@@ -84,6 +84,11 @@
     "30m": false,
     "detected": true
   },
+  "CAD|Building Permits m/m|2026-12-11T13:30:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
   "CAD|Employment Change|2026-12-04T13:30:00+00:00": {
     "1h": false,
     "30m": false,
@@ -709,7 +714,17 @@
     "30m": false,
     "detected": true
   },
+  "USD|Baker Hughes US Oil Rig Count|2026-12-11T18:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
   "USD|Baker Hughes US Total Rig Count|2026-12-04T18:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "USD|Baker Hughes US Total Rig Count|2026-12-11T18:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
