@@ -229,6 +229,11 @@
     "30m": false,
     "detected": true
   },
+  "EUR|Bbk Executive Board Member Mauderer Speech|2026-12-09T17:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
   "EUR|CFTC EUR Non-Commercial Net Positions|2026-11-30T20:30:00+00:00": {
     "1h": false,
     "30m": false,
@@ -255,6 +260,11 @@
     "detected": true
   },
   "EUR|CPI m/m|2026-12-10T07:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "EUR|CPI m/m|2026-12-11T07:45:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -374,6 +384,11 @@
     "30m": false,
     "detected": true
   },
+  "EUR|HICP m/m|2026-12-11T07:45:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
   "EUR|Industrial Production m/m|2026-12-08T07:00:00+00:00": {
     "1h": false,
     "30m": false,
@@ -479,12 +494,42 @@
     "30m": false,
     "detected": true
   },
+  "GBP|GDP 3-Month Avg|2026-12-11T07:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "GBP|GDP MoM|2026-12-11T07:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "GBP|Goods Trade Balance Non-EU|2026-12-11T07:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "GBP|Goods Trade Balance|2026-12-11T07:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "GBP|Industrial Production MoM|2026-12-11T07:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
   "GBP|Lloyds House Price Index MoM|2026-12-07T07:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
   },
   "GBP|Lloyds House Price Index YoY|2026-12-07T07:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "GBP|Manufacturing Production MoM|2026-12-11T07:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -609,12 +654,12 @@
     "30m": false,
     "detected": true
   },
-  "JPY|Tokyo Core CPI y/y|2026-11-26T23:30:00+00:00": {
+  "JPY|au Jibun Bank Services PMI|2026-12-03T00:30:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
   },
-  "JPY|au Jibun Bank Services PMI|2026-12-03T00:30:00+00:00": {
+  "NZD|BusinessNZ Manufacturing Index|2026-12-10T21:30:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -635,6 +680,11 @@
     "detected": true
   },
   "USD|3-Year Note Auction|2026-12-07T18:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "USD|30-Year Bond Auction|2026-12-10T18:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -814,6 +864,11 @@
     "30m": false,
     "detected": true
   },
+  "USD|Federal Budget Balance|2026-12-10T19:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
   "USD|ISM Manufacturing Employment|2026-12-01T15:00:00+00:00": {
     "1h": false,
     "30m": false,
@@ -949,9 +1004,6 @@
     "30m": false,
     "detected": true
   },
-  "summary|daily|2026-11-27T00:00:00+00:00": {
-    "sent": true
-  },
   "summary|daily|2026-11-28T00:00:00+00:00": {
     "sent": true
   },
@@ -968,6 +1020,9 @@
     "sent": true
   },
   "summary|daily|2026-12-03T00:00:00+00:00": {
+    "sent": true
+  },
+  "summary|daily|2026-12-04T00:00:00+00:00": {
     "sent": true
   }
 }

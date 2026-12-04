@@ -1,14 +1,8 @@
 {
- "synced_at": "2026-12-03T04:51:12.224262+00:00",
- "attempted_at": "2026-12-03T04:51:12.224262+00:00",
+ "synced_at": "2026-12-04T09:17:53.603360+00:00",
+ "attempted_at": "2026-12-04T09:17:53.603360+00:00",
  "source": "Upstox public instrument files",
  "expiries": [
-  {
-   "i": "sensex",
-   "t": "Weekly options",
-   "d": "2026-12-03",
-   "listed": true
-  },
   {
    "i": "gold",
    "t": "Futures",
@@ -330,6 +324,12 @@
   {
    "i": "nsesilverm",
    "t": "Options",
+   "d": "2027-01-21",
+   "listed": true
+  },
+  {
+   "i": "sensex",
+   "t": "Weekly options",
    "d": "2027-01-21",
    "listed": true
   },
