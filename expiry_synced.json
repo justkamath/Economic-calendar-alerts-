@@ -1,38 +1,8 @@
 {
- "synced_at": "2026-12-04T09:17:53.603360+00:00",
- "attempted_at": "2026-12-04T09:17:53.603360+00:00",
+ "synced_at": "2026-12-05T17:26:52.379318+00:00",
+ "attempted_at": "2026-12-05T17:26:52.379318+00:00",
  "source": "Upstox public instrument files",
  "expiries": [
-  {
-   "i": "gold",
-   "t": "Futures",
-   "d": "2026-12-04",
-   "listed": true
-  },
-  {
-   "i": "goldm",
-   "t": "Futures",
-   "d": "2026-12-04",
-   "listed": true
-  },
-  {
-   "i": "nsegold",
-   "t": "Futures",
-   "d": "2026-12-04",
-   "listed": true
-  },
-  {
-   "i": "nsesilver",
-   "t": "Futures",
-   "d": "2026-12-04",
-   "listed": true
-  },
-  {
-   "i": "silver",
-   "t": "Futures",
-   "d": "2026-12-04",
-   "listed": true
-  },
   {
    "i": "nifty",
    "t": "Weekly options",
@@ -598,6 +568,12 @@
    "listed": true
   },
   {
+   "i": "goldm",
+   "t": "Options",
+   "d": "2027-02-26",
+   "listed": true
+  },
+  {
    "i": "nsegold",
    "t": "Options",
    "d": "2027-02-26",
@@ -970,6 +946,12 @@
    "listed": true
   },
   {
+   "i": "goldm",
+   "t": "Futures",
+   "d": "2027-06-04",
+   "listed": true
+  },
+  {
    "i": "nsegold",
    "t": "Futures",
    "d": "2027-06-04",
@@ -1282,6 +1264,12 @@
    "listed": true
   },
   {
+   "i": "nsegold",
+   "t": "Options",
+   "d": "2027-11-26",
+   "listed": true
+  },
+  {
    "i": "nsesilverm",
    "t": "Futures",
    "d": "2027-11-30",
@@ -1291,6 +1279,18 @@
    "i": "silverm",
    "t": "Futures",
    "d": "2027-11-30",
+   "listed": true
+  },
+  {
+   "i": "nsegold",
+   "t": "Futures",
+   "d": "2027-12-03",
+   "listed": true
+  },
+  {
+   "i": "nsesilver",
+   "t": "Futures",
+   "d": "2027-12-03",
    "listed": true
   },
   {
