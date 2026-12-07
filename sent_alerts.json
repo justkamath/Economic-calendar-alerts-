@@ -154,21 +154,6 @@
     "30m": false,
     "detected": true
   },
-  "CHF|GDP q/q|2026-11-30T08:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "CHF|GDP y/y|2026-11-30T08:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "CHF|KOF Economic Barometer|2026-11-30T08:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "CHF|SNB Interest Rate Decision|2026-12-10T08:30:00+00:00": {
     "1h": false,
     "30m": false,
@@ -414,11 +399,6 @@
     "30m": false,
     "detected": true
   },
-  "EUR|German Prelim CPI m/m|2026-11-30T07:29:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "EUR|HICP m/m|2026-12-11T07:45:00+00:00": {
     "1h": false,
     "30m": false,
@@ -430,11 +410,6 @@
     "detected": true
   },
   "EUR|Inflation Rate YoY Prel|2026-12-01T05:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|Retail Sales m/m|2026-11-30T07:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -524,11 +499,6 @@
     "30m": false,
     "detected": true
   },
-  "GBP|BoE Consumer Credit|2026-11-30T09:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "GBP|BoE Gov Bailey Speech|2026-12-07T09:15:00+00:00": {
     "1h": false,
     "30m": false,
@@ -570,16 +540,6 @@
     "detected": true
   },
   "GBP|Manufacturing Production MoM|2026-12-11T07:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "GBP|Mortgage Approvals|2026-11-30T09:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "GBP|Mortgage Lending|2026-11-30T09:30:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -690,6 +650,11 @@
     "detected": true
   },
   "JPY|Household Spending y/y|2026-12-07T23:30:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "JPY|Industrial Production m/m|2026-12-14T04:30:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
