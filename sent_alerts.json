@@ -1,9 +1,4 @@
 {
-  "AUD|Ai Group Industry Index|2026-12-01T22:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "AUD|CFTC AUD Non-Commercial Net Positions|2026-12-04T20:30:00+00:00": {
     "1h": false,
     "30m": false,
@@ -69,6 +64,11 @@
     "30m": false,
     "detected": true
   },
+  "CAD|BoC Governor Macklem Speech|2026-12-15T23:26:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
   "CAD|BoC Interest Rate Decision|2026-12-09T14:45:00+00:00": {
     "1h": false,
     "30m": false,
@@ -80,6 +80,11 @@
     "detected": true
   },
   "CAD|Building Permits m/m|2026-12-11T13:30:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "CAD|CMHC Housing Starts|2026-12-15T13:15:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -125,6 +130,11 @@
     "detected": true
   },
   "CAD|Unemployment Rate|2026-12-04T13:30:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "CAD|Wholesale Trade m/m|2026-12-15T13:30:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -255,16 +265,6 @@
     "detected": true
   },
   "EUR|ECB Executive Board Member Elderson Speech|2026-12-10T14:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|ECB Executive Board Member Lane Speech|2026-12-01T15:45:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|ECB Executive Board Member Lane Speech|2026-12-01T18:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -604,6 +604,11 @@
     "30m": false,
     "detected": true
   },
+  "NZD|Current Account 12-Months|2026-12-15T21:45:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
   "NZD|Electronic Card Retail Sales m/m|2026-12-13T21:45:00+00:00": {
     "1h": false,
     "30m": false,
@@ -734,11 +739,6 @@
     "30m": false,
     "detected": true
   },
-  "USD|Construction Spending m/m|2026-12-01T15:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "USD|Core CPI m/m|2026-12-10T13:30:00+00:00": {
     "1h": false,
     "30m": false,
@@ -750,6 +750,11 @@
     "detected": true
   },
   "USD|Core CPI y/y|2026-12-10T13:30:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "USD|Core PPI m/m|2026-12-15T13:30:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -819,11 +824,6 @@
     "30m": false,
     "detected": true
   },
-  "USD|Fed Governor Bowman Speech|2026-12-01T15:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "USD|Fed Governor Cook Speech|2026-12-11T19:15:00+00:00": {
     "1h": false,
     "30m": false,
@@ -840,21 +840,6 @@
     "detected": true
   },
   "USD|Federal Budget Balance|2026-12-10T19:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "USD|ISM Manufacturing Employment|2026-12-01T15:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "USD|ISM Manufacturing PMI|2026-12-01T15:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "USD|ISM Manufacturing Prices Paid|2026-12-01T15:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -879,11 +864,6 @@
     "30m": false,
     "detected": true
   },
-  "USD|JOLTS Job Openings|2026-12-01T15:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "USD|Michigan 5-Year Inflation Expectations|2026-12-04T15:00:00+00:00": {
     "1h": false,
     "30m": false,
@@ -904,12 +884,22 @@
     "30m": false,
     "detected": true
   },
+  "USD|NY Fed Empire State Manufacturing Index|2026-12-15T13:30:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
   "USD|Nonfarm Payrolls|2026-12-04T13:30:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
   },
   "USD|Nonfarm Productivity q/q|2026-12-08T13:30:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "USD|PPI m/m|2026-12-15T13:30:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -939,12 +929,12 @@
     "30m": false,
     "detected": true
   },
-  "USD|S&P Global Manufacturing PMI|2026-12-01T14:45:00+00:00": {
+  "USD|S&P Global Services PMI|2026-12-03T14:45:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
   },
-  "USD|S&P Global Services PMI|2026-12-03T14:45:00+00:00": {
+  "USD|TIC Net Long-Term Transactions|2026-12-15T21:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
