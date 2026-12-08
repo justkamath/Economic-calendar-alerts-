@@ -29,11 +29,6 @@
     "30m": false,
     "detected": true
   },
-  "AUD|RBA Gov Bullock Speaks|2026-12-01T08:15:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "AUD|RBA Interest Rate Decision|2026-12-08T04:30:00+00:00": {
     "1h": false,
     "30m": false,
@@ -169,11 +164,6 @@
     "30m": false,
     "detected": true
   },
-  "CHF|procure.ch Manufacturing PMI|2026-12-01T08:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "CNY|CPI m/m|2026-12-09T01:30:00+00:00": {
     "1h": false,
     "30m": false,
@@ -194,7 +184,32 @@
     "30m": false,
     "detected": true
   },
+  "CNY|Fixed Asset Investment y/y|2026-12-15T02:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "CNY|Industrial Production YTD y/y|2026-12-15T02:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "CNY|Industrial Production y/y|2026-12-15T02:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "CNY|NBS Press Conference on Economic Situation|2026-12-15T02:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
   "CNY|PPI y/y|2026-12-09T01:30:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "CNY|Unemployment Rate|2026-12-15T02:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -240,6 +255,11 @@
     "detected": true
   },
   "EUR|CPI y/y|2026-12-10T07:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "EUR|CPI y/y|2026-12-15T08:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -359,12 +379,12 @@
     "30m": false,
     "detected": true
   },
-  "EUR|Industrial Production m/m|2026-12-08T07:00:00+00:00": {
+  "EUR|HICP y/y|2026-12-15T08:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
   },
-  "EUR|Inflation Rate YoY Prel|2026-12-01T05:30:00+00:00": {
+  "EUR|Industrial Production m/m|2026-12-08T07:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -380,31 +400,6 @@
     "detected": true
   },
   "EUR|S&P Global Construction PMI|2026-12-04T08:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|S&P Global Manufacturing PMI|2026-12-01T08:15:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|S&P Global Manufacturing PMI|2026-12-01T08:45:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|S&P Global Manufacturing PMI|2026-12-01T08:50:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|S&P Global Manufacturing PMI|2026-12-01T08:55:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|S&P Global Manufacturing PMI|2026-12-01T09:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -449,12 +444,22 @@
     "30m": false,
     "detected": true
   },
+  "GBP|Average Earnings incl. Bonus (3Mo/Yr)|2026-12-15T07:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
   "GBP|BRC Retail Sales Monitor YoY|2026-12-08T00:01:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
   },
   "GBP|BoE Gov Bailey Speech|2026-12-07T09:15:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "GBP|Employment Change|2026-12-15T07:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -499,22 +504,17 @@
     "30m": false,
     "detected": true
   },
-  "GBP|Nationwide Housing Prices MoM|2026-12-01T07:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "GBP|Nationwide Housing Prices YoY|2026-12-01T07:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "GBP|RICS House Price Balance|2026-12-10T00:01:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
   },
   "GBP|S&P Global Construction PMI|2026-12-04T09:30:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "GBP|Unemployment Rate|2026-12-15T07:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -1005,6 +1005,9 @@
     "sent": true
   },
   "summary|daily|2026-12-07T00:00:00+00:00": {
+    "sent": true
+  },
+  "summary|daily|2026-12-08T00:00:00+00:00": {
     "sent": true
   }
 }
