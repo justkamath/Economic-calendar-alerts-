@@ -229,16 +229,6 @@
     "30m": false,
     "detected": true
   },
-  "EUR|CPI Flash Estimate y/y|2026-12-01T10:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|CPI m/m|2026-12-01T10:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "EUR|CPI m/m|2026-12-10T07:00:00+00:00": {
     "1h": false,
     "30m": false,
@@ -249,32 +239,12 @@
     "30m": false,
     "detected": true
   },
-  "EUR|CPI y/y|2026-12-01T10:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "EUR|CPI y/y|2026-12-10T07:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
   },
   "EUR|CPI y/y|2026-12-15T08:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|Core CPI Flash Estimate y/y|2026-12-01T10:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|Core CPI y/y|2026-12-01T10:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|Core CPI|2026-12-01T10:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -389,6 +359,11 @@
     "30m": false,
     "detected": true
   },
+  "EUR|Industrial Production m/m|2026-12-15T10:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
   "EUR|S&P Global Composite PMI|2026-12-03T08:15:00+00:00": {
     "1h": false,
     "30m": false,
@@ -440,6 +415,16 @@
     "detected": true
   },
   "EUR|Unemployment Rate|2026-12-02T10:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "EUR|ZEW Economic Sentiment Indicator|2026-12-15T10:05:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "EUR|ZEW Economic Situation|2026-12-15T10:05:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
