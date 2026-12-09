@@ -14,16 +14,6 @@
     "30m": false,
     "detected": true
   },
-  "AUD|GDP q/q|2026-12-02T00:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "AUD|GDP y/y|2026-12-02T00:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "AUD|RBA Interest Rate Decision|2026-12-08T04:30:00+00:00": {
     "1h": false,
     "30m": false,
@@ -135,11 +125,6 @@
     "detected": true
   },
   "CAD|Wholesale Trade m/m|2026-12-15T13:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "CHF|CPI m/m|2026-12-02T07:30:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -444,6 +429,11 @@
     "30m": false,
     "detected": true
   },
+  "GBP|Core Inflation Rate YoY|2026-12-16T07:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
   "GBP|Employment Change|2026-12-15T07:00:00+00:00": {
     "1h": false,
     "30m": false,
@@ -470,6 +460,16 @@
     "detected": true
   },
   "GBP|Industrial Production MoM|2026-12-11T07:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "GBP|Inflation Rate MoM|2026-12-16T07:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "GBP|Inflation Rate YoY|2026-12-16T07:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -510,6 +510,11 @@
     "detected": true
   },
   "JPY|Adjusted Current Account|2026-12-07T23:50:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "JPY|Adjusted Trade Balance|2026-12-15T23:50:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -559,6 +564,11 @@
     "30m": false,
     "detected": true
   },
+  "JPY|Exports y/y|2026-12-15T23:50:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
   "JPY|GDP Price Index y/y|2026-12-07T23:50:00+00:00": {
     "1h": false,
     "30m": false,
@@ -594,7 +604,22 @@
     "30m": false,
     "detected": true
   },
+  "JPY|Tertiary Industry Activity Index m/m|2026-12-16T04:30:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "JPY|Trade Balance|2026-12-15T23:50:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
   "JPY|au Jibun Bank Services PMI|2026-12-03T00:30:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "JPY|au Jibun Bank Services PMI|2026-12-16T00:30:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -964,9 +989,6 @@
     "30m": false,
     "detected": true
   },
-  "summary|daily|2026-12-02T00:00:00+00:00": {
-    "sent": true
-  },
   "summary|daily|2026-12-03T00:00:00+00:00": {
     "sent": true
   },
@@ -983,6 +1005,9 @@
     "sent": true
   },
   "summary|daily|2026-12-08T00:00:00+00:00": {
+    "sent": true
+  },
+  "summary|daily|2026-12-09T00:00:00+00:00": {
     "sent": true
   }
 }

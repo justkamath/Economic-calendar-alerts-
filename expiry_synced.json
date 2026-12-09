@@ -1,14 +1,8 @@
 {
- "synced_at": "2026-12-08T01:49:29.313010+00:00",
- "attempted_at": "2026-12-08T01:49:29.313010+00:00",
+ "synced_at": "2026-12-09T07:37:16.103479+00:00",
+ "attempted_at": "2026-12-09T07:37:16.103479+00:00",
  "source": "Upstox public instrument files",
  "expiries": [
-  {
-   "i": "nifty",
-   "t": "Weekly options",
-   "d": "2026-12-08",
-   "listed": true
-  },
   {
    "i": "nsecrude",
    "t": "Options",
@@ -235,6 +229,12 @@
    "i": "nsecrude",
    "t": "Options",
    "d": "2027-01-08",
+   "listed": true
+  },
+  {
+   "i": "nifty",
+   "t": "Weekly options",
+   "d": "2027-01-12",
    "listed": true
   },
   {
