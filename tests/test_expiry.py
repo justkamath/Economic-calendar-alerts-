@@ -8,6 +8,7 @@ from datetime import date, datetime, timezone
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 import commands  # noqa: E402
+import config as cfg  # noqa: E402
 import expiry  # noqa: E402
 import expiry_reminders as reminders  # noqa: E402
 from subscribers import Audience, SubscriberStore  # noqa: E402
@@ -21,11 +22,14 @@ _REAL_SYNCED = expiry.SYNCED_FILE
 def setUpModule():
     expiry.SYNCED_FILE = _SEED
     expiry._cache.clear()
+    global _REAL_HOUR
+    _REAL_HOUR, cfg.SUMMARY_HOUR = cfg.SUMMARY_HOUR, 8        # these tests are written for an 8 am summary
 
 
 def tearDownModule():
     expiry.SYNCED_FILE = _REAL_SYNCED
     expiry._cache.clear()
+    cfg.SUMMARY_HOUR = _REAL_HOUR
 
 KEY = "a-long-random-secret-key-123456"
 DATA = {"holiday_years": [2026],
@@ -513,6 +517,16 @@ class Reminders(unittest.TestCase):
         self.assertNotIn("Nifty", text)
         self.assertEqual(self.run_at(utc(2026, 11, 19, 17, 30)), 0)       # 5:30 pm: no repeat
         self.assertEqual(self.run_at(utc(2026, 11, 20, 8, 30)), 0)        # nothing the next day
+
+    def test_with_a_midnight_summary_the_expiry_note_comes_at_midnight_too(self):
+        self.store.update("7", expiry=["crude"])
+        old, cfg.SUMMARY_HOUR = cfg.SUMMARY_HOUR, 0
+        try:
+            self.assertEqual(self.run_at(utc(2026, 11, 19, 0, 5)), 1)       # 12:05 am on the day
+            self.assertIn("Expiry today", self.bot.sent[0][1])
+            self.assertEqual(self.run_at(utc(2026, 11, 19, 0, 20)), 0)      # only once
+        finally:
+            cfg.SUMMARY_HOUR = old
 
     def test_two_instruments_arrive_as_one_message(self):
         self.store.update("7", expiry=["nifty", "banknifty"])
