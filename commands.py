@@ -66,7 +66,7 @@ HELP = (
     "Your own setup stays as it is.\n\n"
     "<b>🔔 How we ping you</b>\n"
     f"{REMINDERS}\n"
-    "📅 Expiry day? A note at 8 am with the summary, and one the evening before.\n\n"
+    f"📅 Expiry day? A note at {cfg.summary_at_text()} with the summary, and one the evening before.\n\n"
     "🧩 <b>Buttons gone?</b>\n"
     "Tap the little keyboard icon next to the message box,\n"
     "or send /menu.\n\n"
