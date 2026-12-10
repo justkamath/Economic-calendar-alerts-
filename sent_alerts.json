@@ -14,6 +14,16 @@
     "30m": false,
     "detected": true
   },
+  "AUD|Employment Change|2026-12-17T00:30:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "AUD|Full-Time Employment Change|2026-12-17T00:30:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
   "AUD|RBA Interest Rate Decision|2026-12-08T04:30:00+00:00": {
     "1h": false,
     "30m": false,
@@ -34,7 +44,7 @@
     "30m": false,
     "detected": true
   },
-  "AUD|Trade Balance|2026-12-03T00:30:00+00:00": {
+  "AUD|Unemployment Rate|2026-12-17T00:30:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -164,16 +174,6 @@
     "30m": false,
     "detected": true
   },
-  "CNY|Caixin Composite PMI|2026-12-03T01:45:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "CNY|Caixin Services PMI|2026-12-03T01:45:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "CNY|Fixed Asset Investment y/y|2026-12-15T02:00:00+00:00": {
     "1h": false,
     "30m": false,
@@ -229,12 +229,32 @@
     "30m": false,
     "detected": true
   },
+  "EUR|CPI m/m|2026-12-17T10:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
   "EUR|CPI y/y|2026-12-10T07:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
   },
   "EUR|CPI y/y|2026-12-15T08:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "EUR|CPI y/y|2026-12-17T10:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "EUR|Core CPI y/y|2026-12-17T10:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "EUR|Core CPI|2026-12-17T10:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -260,11 +280,6 @@
     "detected": true
   },
   "EUR|ECB Executive Board Member Lane Speech|2026-12-09T12:55:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|ECB President Lagarde Speech|2026-12-03T09:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -314,22 +329,27 @@
     "30m": false,
     "detected": true
   },
+  "EUR|Ifo Business Climate|2026-12-17T09:30:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "EUR|Ifo Business Expectations|2026-12-17T09:30:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "EUR|Ifo Current Business Situation|2026-12-17T09:30:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
   "EUR|Industrial Production m/m|2026-12-08T07:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
   },
   "EUR|Industrial Production m/m|2026-12-15T10:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|S&P Global Composite PMI|2026-12-03T08:15:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|S&P Global Composite PMI|2026-12-03T09:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -355,31 +375,6 @@
     "detected": true
   },
   "EUR|S&P Global Manufacturing PMI|2026-12-16T09:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|S&P Global Services PMI|2026-12-03T08:15:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|S&P Global Services PMI|2026-12-03T08:45:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|S&P Global Services PMI|2026-12-03T08:50:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|S&P Global Services PMI|2026-12-03T08:55:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|S&P Global Services PMI|2026-12-03T09:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -410,6 +405,16 @@
     "detected": true
   },
   "EUR|Trade Balance|2026-12-16T10:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "EUR|Unemployment Rate|2026-12-17T05:30:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "EUR|Wage Costs y/y|2026-12-17T10:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -524,11 +529,6 @@
     "30m": false,
     "detected": true
   },
-  "JPY|10-Year JGB Auction|2026-12-03T03:35:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "JPY|Adjusted Current Account|2026-12-07T23:50:00+00:00": {
     "1h": false,
     "30m": false,
@@ -630,11 +630,6 @@
     "detected": true
   },
   "JPY|Trade Balance|2026-12-15T23:50:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "JPY|au Jibun Bank Services PMI|2026-12-03T00:30:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -1054,9 +1049,6 @@
     "30m": false,
     "detected": true
   },
-  "summary|daily|2026-12-03T00:00:00+00:00": {
-    "sent": true
-  },
   "summary|daily|2026-12-04T00:00:00+00:00": {
     "sent": true
   },
@@ -1073,6 +1065,9 @@
     "sent": true
   },
   "summary|daily|2026-12-09T00:00:00+00:00": {
+    "sent": true
+  },
+  "summary|daily|2026-12-10T00:00:00+00:00": {
     "sent": true
   }
 }
