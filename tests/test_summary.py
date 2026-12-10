@@ -263,6 +263,20 @@ class SummaryTests(unittest.TestCase):
         summary.maybe_send_summary([ev(2)], NOW - timedelta(hours=2), n, st)
         self.assertEqual(n.sent, [])
 
+    def test_midnight_summary_holds_the_early_morning_events(self):
+        cfg.SUMMARY_HOUR = 0
+        midnight = NOW - timedelta(hours=8, minutes=25)          # 00:05 IST
+        early = [ev(-8, "High", "Half past midnight"), ev(-6.5, "High", "Two am"),
+                 ev(5, "High", "Evening one")]
+        n, st = FakeNotifier(), {}
+        summary.maybe_send_summary(early, midnight, n, st)
+        text = whole(n.sent)
+        for title in ("Half past midnight", "Two am", "Evening one"):
+            self.assertIn(title, text)
+        count = len(n.sent)
+        summary.maybe_send_summary(early, midnight + timedelta(minutes=30), n, st)
+        self.assertEqual(len(n.sent), count)                     # not sent twice that day
+
     def test_resend_forces_summary_even_if_sent_or_early(self):
         n, st = FakeNotifier(), {}
         early = NOW - timedelta(hours=2)  # 06:30 IST, before SUMMARY_HOUR
