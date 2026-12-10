@@ -49,6 +49,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           RESEND_DETECTION: ${{ github.event_name == 'workflow_dispatch' && inputs.resend_alerts || false }}
+          SUMMARY_HOUR: ${{ vars.SUMMARY_HOUR || '0' }}
           RESEND_SUMMARY: ${{ github.event_name == 'workflow_dispatch' && inputs.resend_summary || false }}
           ALERT_MIN_IMPACT: ${{ vars.ALERT_MIN_IMPACT || 'high' }}
           USE_DATABASE: ${{ vars.USE_DATABASE || 'false' }}
