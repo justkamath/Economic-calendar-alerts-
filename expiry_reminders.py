@@ -1,6 +1,6 @@
 """Expiry reminders, only for the instruments each person picked, weekly and
 monthly kept apart: one the evening before expiry (from 5 pm IST) and one on the
-day itself from the daily summary hour (8 am IST), sent right after the summary.
+day itself from the daily summary hour (SUMMARY_HOUR, 12 am IST), sent right after the summary.
 What was already sent is kept per person inside the encrypted subscribers file."""
 import time
 from datetime import time as clock, timedelta
@@ -29,7 +29,7 @@ def due_for(keys, now):
 def due_today(keys, now):
     """[(token, key, row)] instruments expiring today, once the summary hour is reached."""
     ist = now.astimezone(expiry.IST)
-    if ist.hour < cfg.SUMMARY_HOUR or ist.time() >= EVE_FROM:   # 8 am to 5 pm only
+    if ist.hour < cfg.SUMMARY_HOUR or ist.time() >= EVE_FROM:   # summary hour to 5 pm only
         return []
     today = ist.date()
     out = []
