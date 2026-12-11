@@ -109,11 +109,6 @@
     "30m": false,
     "detected": true
   },
-  "CAD|Labor Productivity q/q|2026-12-03T13:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "CAD|Trade Balance|2026-12-08T13:30:00+00:00": {
     "1h": false,
     "30m": false,
@@ -460,6 +455,11 @@
     "detected": true
   },
   "GBP|GDP MoM|2026-12-11T07:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
+  "GBP|GDP m/m|2026-12-11T07:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -859,17 +859,17 @@
     "30m": false,
     "detected": true
   },
+  "USD|FOMC Member Waller Speaks|2026-12-11T19:00:00+00:00": {
+    "1h": false,
+    "30m": false,
+    "detected": true
+  },
   "USD|FOMC Press Conference|2026-12-09T19:30:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
   },
   "USD|FOMC Statement|2026-12-09T19:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "USD|Factory Orders m/m|2026-12-03T15:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -905,21 +905,6 @@
     "detected": true
   },
   "USD|Federal Budget Balance|2026-12-10T19:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "USD|ISM Non-Manufacturing Employment|2026-12-03T15:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "USD|ISM Non-Manufacturing PMI|2026-12-03T15:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "USD|ISM Non-Manufacturing Prices Paid|2026-12-03T15:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -1009,16 +994,6 @@
     "30m": false,
     "detected": true
   },
-  "USD|S&P Global Composite PMI|2026-12-03T14:45:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "USD|S&P Global Services PMI|2026-12-03T14:45:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "USD|TIC Net Long-Term Transactions|2026-12-15T21:00:00+00:00": {
     "1h": false,
     "30m": false,
@@ -1049,9 +1024,6 @@
     "30m": false,
     "detected": true
   },
-  "summary|daily|2026-12-04T00:00:00+00:00": {
-    "sent": true
-  },
   "summary|daily|2026-12-05T00:00:00+00:00": {
     "sent": true
   },
@@ -1068,6 +1040,9 @@
     "sent": true
   },
   "summary|daily|2026-12-10T00:00:00+00:00": {
+    "sent": true
+  },
+  "summary|daily|2026-12-11T00:00:00+00:00": {
     "sent": true
   }
 }
