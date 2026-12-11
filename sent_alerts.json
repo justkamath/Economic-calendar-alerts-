@@ -460,7 +460,7 @@
     "detected": true
   },
   "GBP|GDP m/m|2026-12-11T07:00:00+00:00": {
-    "1h": false,
+    "1h": true,
     "30m": false,
     "detected": true
   },
