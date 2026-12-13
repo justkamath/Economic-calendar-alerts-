@@ -234,11 +234,6 @@
     "30m": false,
     "detected": true
   },
-  "EUR|ECB Executive Board Member Lane Speech|2026-12-05T16:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "EUR|ECB Executive Board Member Lane Speech|2026-12-09T12:55:00+00:00": {
     "1h": false,
     "30m": false,
@@ -879,9 +874,6 @@
     "30m": false,
     "detected": true
   },
-  "summary|daily|2026-12-06T00:00:00+00:00": {
-    "sent": true
-  },
   "summary|daily|2026-12-07T00:00:00+00:00": {
     "sent": true
   },
@@ -898,6 +890,9 @@
     "sent": true
   },
   "summary|daily|2026-12-12T00:00:00+00:00": {
+    "sent": true
+  },
+  "summary|daily|2026-12-13T00:00:00+00:00": {
     "sent": true
   }
 }
