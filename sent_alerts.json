@@ -289,16 +289,6 @@
     "30m": false,
     "detected": true
   },
-  "EUR|Factory Orders m/m|2026-12-07T07:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|Factory Orders y/y|2026-12-07T07:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "EUR|French Flash Manufacturing PMI|2026-12-16T08:15:00+00:00": {
     "1h": false,
     "30m": false,
@@ -525,16 +515,6 @@
     "detected": true
   },
   "GBP|Inflation Rate YoY|2026-12-16T07:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "GBP|Lloyds House Price Index MoM|2026-12-07T07:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "GBP|Lloyds House Price Index YoY|2026-12-07T07:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -1028,7 +1008,6 @@
     "sent": true
   },
   "summary|daily|2026-12-14T00:00:00+00:00": {
-    "parts_sent": 1,
-    "sent": false
+    "sent": true
   }
 }
