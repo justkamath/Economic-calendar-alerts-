@@ -4,37 +4,12 @@
     "30m": false,
     "detected": true
   },
-  "AUD|Cash Rate|2026-12-08T03:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "AUD|Employment Change|2026-12-17T00:30:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
   },
   "AUD|Full-Time Employment Change|2026-12-17T00:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "AUD|RBA Interest Rate Decision|2026-12-08T04:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "AUD|RBA Press Conference|2026-12-08T04:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "AUD|RBA Rate Statement|2026-12-08T03:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "AUD|RBA Rate Statement|2026-12-08T04:30:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -320,11 +295,6 @@
     "detected": true
   },
   "EUR|Ifo Current Business Situation|2026-12-17T09:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|Industrial Production m/m|2026-12-08T07:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
