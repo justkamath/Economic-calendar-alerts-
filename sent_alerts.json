@@ -489,11 +489,6 @@
     "30m": false,
     "detected": true
   },
-  "USD|30-Year Bond Auction|2026-12-10T18:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "USD|Baker Hughes US Oil Rig Count|2026-12-11T18:00:00+00:00": {
     "1h": false,
     "30m": false,
@@ -629,11 +624,6 @@
     "30m": false,
     "detected": true
   },
-  "USD|WASDE Report|2026-12-10T17:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "summary|daily|2026-12-11T00:00:00+00:00": {
     "sent": true
   },
@@ -653,6 +643,9 @@
     "sent": true
   },
   "summary|daily|2026-12-17T00:00:00+00:00": {
+    "sent": true
+  },
+  "summary|daily|2026-12-18T00:00:00+00:00": {
     "sent": true
   }
 }
