@@ -464,11 +464,6 @@
     "30m": false,
     "detected": true
   },
-  "NZD|BusinessNZ Manufacturing Index|2026-12-10T21:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "NZD|Current Account 12-Months|2026-12-15T21:45:00+00:00": {
     "1h": false,
     "30m": false,
@@ -565,11 +560,6 @@
     "detected": true
   },
   "USD|Fed Industrial Production y/y|2026-12-16T14:15:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "USD|Federal Budget Balance|2026-12-10T19:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
