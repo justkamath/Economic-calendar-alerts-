@@ -74,36 +74,6 @@
     "30m": false,
     "detected": true
   },
-  "CHF|SNB Interest Rate Decision|2026-12-10T08:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "CHF|SNB Interest Rate Decision|2026-12-10T09:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "CHF|SNB Monetary Policy Assessment|2026-12-10T08:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "CHF|SNB Monetary Policy Assessment|2026-12-10T09:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "CHF|SNB News Conference|2026-12-10T09:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "CHF|SNB Press Conference|2026-12-10T09:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "CHF|SNB Quarterly Bulletin|2026-12-16T14:00:00+00:00": {
     "1h": false,
     "30m": false,
@@ -165,11 +135,6 @@
     "detected": true
   },
   "EUR|Core CPI|2026-12-17T10:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|ECB Executive Board Member Elderson Speech|2026-12-10T14:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -560,36 +525,6 @@
     "detected": true
   },
   "USD|CFTC S&P 500 Non-Commercial Net Positions|2026-12-11T20:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "USD|CPI m/m|2026-12-10T13:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "USD|CPI y/y|2026-12-10T13:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "USD|CPI|2026-12-10T13:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "USD|Core CPI m/m|2026-12-10T13:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "USD|Core CPI n.s.a. m/m|2026-12-10T13:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "USD|Core CPI y/y|2026-12-10T13:30:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
