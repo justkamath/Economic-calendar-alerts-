@@ -419,11 +419,6 @@
     "30m": false,
     "detected": true
   },
-  "GBP|RICS House Price Balance|2026-12-10T00:01:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "GBP|Retail Sales m/m|2026-12-18T07:00:00+00:00": {
     "1h": false,
     "30m": false,
@@ -455,11 +450,6 @@
     "detected": true
   },
   "JPY|BOJ Press Conference|2026-12-18T06:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "JPY|BSI Large Manufacturing|2026-12-09T23:50:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -718,9 +708,6 @@
     "1h": false,
     "30m": false,
     "detected": true
-  },
-  "summary|daily|2026-12-10T00:00:00+00:00": {
-    "sent": true
   },
   "summary|daily|2026-12-11T00:00:00+00:00": {
     "sent": true
