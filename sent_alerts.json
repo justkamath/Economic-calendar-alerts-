@@ -139,22 +139,12 @@
     "30m": false,
     "detected": true
   },
-  "EUR|CPI m/m|2026-12-10T07:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "EUR|CPI m/m|2026-12-11T07:45:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
   },
   "EUR|CPI m/m|2026-12-17T10:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|CPI y/y|2026-12-10T07:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
