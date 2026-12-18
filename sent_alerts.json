@@ -434,16 +434,6 @@
     "30m": false,
     "detected": true
   },
-  "USD|Baker Hughes US Oil Rig Count|2026-12-11T18:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "USD|Baker Hughes US Total Rig Count|2026-12-11T18:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "USD|Business Inventories m/m|2026-12-16T15:00:00+00:00": {
     "1h": false,
     "30m": false,
@@ -583,6 +573,9 @@
     "sent": true
   },
   "summary|daily|2026-12-18T00:00:00+00:00": {
+    "sent": true
+  },
+  "summary|daily|2026-12-19T00:00:00+00:00": {
     "sent": true
   }
 }
