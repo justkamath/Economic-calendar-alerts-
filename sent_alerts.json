@@ -314,36 +314,6 @@
     "30m": false,
     "detected": true
   },
-  "GBP|GDP 3-Month Avg|2026-12-11T07:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "GBP|GDP MoM|2026-12-11T07:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "GBP|GDP m/m|2026-12-11T07:00:00+00:00": {
-    "1h": true,
-    "30m": false,
-    "detected": true
-  },
-  "GBP|Goods Trade Balance Non-EU|2026-12-11T07:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "GBP|Goods Trade Balance|2026-12-11T07:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "GBP|Industrial Production MoM|2026-12-11T07:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "GBP|Inflation Rate MoM|2026-12-16T07:00:00+00:00": {
     "1h": false,
     "30m": false,
@@ -355,11 +325,6 @@
     "detected": true
   },
   "GBP|MPC Official Bank Rate Votes|2026-12-17T12:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "GBP|Manufacturing Production MoM|2026-12-11T07:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
