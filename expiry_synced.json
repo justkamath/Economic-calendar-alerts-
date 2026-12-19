@@ -1,26 +1,8 @@
 {
- "synced_at": "2026-12-17T22:40:36.525193+00:00",
- "attempted_at": "2026-12-17T22:40:36.525193+00:00",
+ "synced_at": "2026-12-19T01:25:51.256622+00:00",
+ "attempted_at": "2026-12-19T01:25:51.256622+00:00",
  "source": "Upstox public instrument files",
  "expiries": [
-  {
-   "i": "crude",
-   "t": "Futures",
-   "d": "2026-12-18",
-   "listed": true
-  },
-  {
-   "i": "crudem",
-   "t": "Futures",
-   "d": "2026-12-18",
-   "listed": true
-  },
-  {
-   "i": "nsecrude",
-   "t": "Futures",
-   "d": "2026-12-18",
-   "listed": true
-  },
   {
    "i": "nsenatgas",
    "t": "Options",
@@ -376,6 +358,12 @@
    "listed": true
   },
   {
+   "i": "sensex",
+   "t": "Weekly options",
+   "d": "2027-02-04",
+   "listed": true
+  },
+  {
    "i": "gold",
    "t": "Futures",
    "d": "2027-02-05",
@@ -595,6 +583,12 @@
    "i": "silver",
    "t": "Futures",
    "d": "2027-03-05",
+   "listed": true
+  },
+  {
+   "i": "nsecrude",
+   "t": "Options",
+   "d": "2027-03-10",
    "listed": true
   },
   {
@@ -929,6 +923,12 @@
   },
   {
    "i": "crudem",
+   "t": "Futures",
+   "d": "2027-06-21",
+   "listed": true
+  },
+  {
+   "i": "nsecrude",
    "t": "Futures",
    "d": "2027-06-21",
    "listed": true
