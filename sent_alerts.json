@@ -359,26 +359,6 @@
     "30m": false,
     "detected": true
   },
-  "JPY|BoJ Tankan Large All Industry Capex|2026-12-13T23:50:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "JPY|BoJ Tankan Large Manufacturing Index|2026-12-13T23:50:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "JPY|BoJ Tankan Large Manufacturing Outlook|2026-12-13T23:50:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "JPY|BoJ Tankan Large Non-Manufacturing Index|2026-12-13T23:50:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "JPY|Exports y/y|2026-12-15T23:50:00+00:00": {
     "1h": false,
     "30m": false,
@@ -415,11 +395,6 @@
     "detected": true
   },
   "NZD|Current Account 12-Months|2026-12-15T21:45:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "NZD|Electronic Card Retail Sales m/m|2026-12-13T21:45:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
