@@ -49,11 +49,6 @@
     "30m": false,
     "detected": true
   },
-  "EUR|CPI y/y|2026-12-15T08:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "EUR|CPI y/y|2026-12-17T10:00:00+00:00": {
     "1h": false,
     "30m": false,
@@ -100,11 +95,6 @@
     "detected": true
   },
   "EUR|German Flash Services PMI|2026-12-16T08:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|HICP y/y|2026-12-15T08:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -204,27 +194,12 @@
     "30m": false,
     "detected": true
   },
-  "GBP|Average Earnings Index 3m/y|2026-12-15T07:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "GBP|Average Earnings incl. Bonus (3Mo/Yr)|2026-12-15T07:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "GBP|CPI y/y|2026-12-16T07:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
   },
   "GBP|Core Inflation Rate YoY|2026-12-16T07:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "GBP|Employment Change|2026-12-15T07:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -275,11 +250,6 @@
     "detected": true
   },
   "GBP|S&P Global Services PMI Flash|2026-12-16T09:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "GBP|Unemployment Rate|2026-12-15T07:00:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
