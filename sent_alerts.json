@@ -14,11 +14,6 @@
     "30m": false,
     "detected": true
   },
-  "CAD|BOC Gov Macklem Speaks|2026-12-15T19:20:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "CAD|BoC Governor Macklem Speech|2026-12-15T23:26:00+00:00": {
     "1h": false,
     "30m": false,
@@ -379,11 +374,6 @@
     "30m": false,
     "detected": true
   },
-  "USD|TIC Net Long-Term Transactions|2026-12-15T21:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "summary|daily|2026-12-16T00:00:00+00:00": {
     "sent": true
   },
@@ -403,6 +393,9 @@
     "sent": true
   },
   "summary|daily|2026-12-22T00:00:00+00:00": {
+    "sent": true
+  },
+  "summary|daily|2026-12-23T00:00:00+00:00": {
     "sent": true
   }
 }
