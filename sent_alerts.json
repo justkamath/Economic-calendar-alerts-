@@ -24,17 +24,7 @@
     "30m": false,
     "detected": true
   },
-  "CAD|CMHC Housing Starts|2026-12-15T13:15:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "CAD|GDP m/m|2026-12-23T13:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "CAD|Wholesale Trade m/m|2026-12-15T13:30:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -114,11 +104,6 @@
     "30m": false,
     "detected": true
   },
-  "EUR|Industrial Production m/m|2026-12-15T10:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "EUR|Main Refinancing Rate|2026-12-17T13:15:00+00:00": {
     "1h": false,
     "30m": false,
@@ -180,16 +165,6 @@
     "detected": true
   },
   "EUR|Wage Costs y/y|2026-12-17T10:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|ZEW Economic Sentiment Indicator|2026-12-15T10:05:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "EUR|ZEW Economic Situation|2026-12-15T10:05:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -334,11 +309,6 @@
     "30m": false,
     "detected": true
   },
-  "USD|Core PPI m/m|2026-12-15T13:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "USD|Core Retail Sales m/m|2026-12-16T13:30:00+00:00": {
     "1h": false,
     "30m": false,
@@ -370,16 +340,6 @@
     "detected": true
   },
   "USD|Final GDP q/q|2026-12-23T13:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "USD|NY Fed Empire State Manufacturing Index|2026-12-15T13:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "USD|PPI m/m|2026-12-15T13:30:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
