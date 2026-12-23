@@ -1,14 +1,8 @@
 {
- "synced_at": "2026-12-22T08:46:04.570567+00:00",
- "attempted_at": "2026-12-22T08:46:04.570567+00:00",
+ "synced_at": "2026-12-23T15:14:26.276026+00:00",
+ "attempted_at": "2026-12-23T15:14:26.276026+00:00",
  "source": "Upstox public instrument files",
  "expiries": [
-  {
-   "i": "nifty",
-   "t": "Weekly options",
-   "d": "2026-12-22",
-   "listed": true
-  },
   {
    "i": "natgas",
    "t": "Options",
@@ -349,6 +343,12 @@
    "i": "silver",
    "t": "Futures",
    "d": "2027-01-29",
+   "listed": true
+  },
+  {
+   "i": "nifty",
+   "t": "Weekly options",
+   "d": "2027-02-02",
    "listed": true
   },
   {
