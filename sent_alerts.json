@@ -14,11 +14,6 @@
     "30m": false,
     "detected": true
   },
-  "CAD|BoC Governor Macklem Speech|2026-12-15T23:26:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "CAD|GDP m/m|2026-12-23T13:30:00+00:00": {
     "1h": false,
     "30m": false,
@@ -224,11 +219,6 @@
     "30m": false,
     "detected": true
   },
-  "JPY|Adjusted Trade Balance|2026-12-15T23:50:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "JPY|BOJ Gov Ueda Speaks|2026-12-24T01:05:00+00:00": {
     "1h": false,
     "30m": false,
@@ -244,11 +234,6 @@
     "30m": false,
     "detected": true
   },
-  "JPY|Exports y/y|2026-12-15T23:50:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "JPY|Monetary Policy Statement|2026-12-18T03:30:00+00:00": {
     "1h": false,
     "30m": false,
@@ -260,21 +245,6 @@
     "detected": true
   },
   "JPY|Tokyo Core CPI y/y|2026-12-24T23:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "JPY|Trade Balance|2026-12-15T23:50:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "JPY|au Jibun Bank Services PMI|2026-12-16T00:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "NZD|Current Account 12-Months|2026-12-15T21:45:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -373,9 +343,6 @@
     "1h": true,
     "30m": false,
     "detected": true
-  },
-  "summary|daily|2026-12-16T00:00:00+00:00": {
-    "sent": true
   },
   "summary|daily|2026-12-17T00:00:00+00:00": {
     "sent": true
