@@ -1,19 +1,4 @@
 {
-  "AUD|Employment Change|2026-12-17T00:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "AUD|Full-Time Employment Change|2026-12-17T00:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "AUD|Unemployment Rate|2026-12-17T00:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "CAD|GDP m/m|2026-12-23T13:30:00+00:00": {
     "1h": false,
     "30m": false,
@@ -111,7 +96,7 @@
   },
   "JPY|BOJ Gov Ueda Speaks|2026-12-24T01:05:00+00:00": {
     "1h": false,
-    "30m": false,
+    "30m": true,
     "detected": true
   },
   "JPY|BOJ Policy Rate|2026-12-18T03:30:00+00:00": {
@@ -130,16 +115,6 @@
     "detected": true
   },
   "JPY|Tokyo Core CPI y/y|2026-12-24T23:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "NZD|GDP Annual Change|2026-12-16T21:45:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "NZD|GDP q/q|2026-12-16T21:45:00+00:00": {
     "1h": false,
     "30m": false,
     "detected": true
@@ -178,9 +153,6 @@
     "1h": true,
     "30m": false,
     "detected": true
-  },
-  "summary|daily|2026-12-17T00:00:00+00:00": {
-    "sent": true
   },
   "summary|daily|2026-12-18T00:00:00+00:00": {
     "sent": true
