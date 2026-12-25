@@ -4,24 +4,9 @@
     "30m": false,
     "detected": true
   },
-  "EUR|EU Economic Summit|2026-12-18T11:15:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
-  "GBP|Retail Sales m/m|2026-12-18T07:00:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "JPY|BOJ Gov Ueda Speaks|2026-12-24T01:05:00+00:00": {
     "1h": false,
     "30m": true,
-    "detected": true
-  },
-  "JPY|BOJ Press Conference|2026-12-18T06:30:00+00:00": {
-    "1h": false,
-    "30m": false,
     "detected": true
   },
   "JPY|Tokyo Core CPI y/y|2026-12-24T23:30:00+00:00": {
