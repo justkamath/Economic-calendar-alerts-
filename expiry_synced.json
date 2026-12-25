@@ -1,6 +1,6 @@
 {
- "synced_at": "2026-12-24T20:08:00.056361+00:00",
- "attempted_at": "2026-12-24T20:08:00.056361+00:00",
+ "synced_at": "2026-12-25T23:21:41.553993+00:00",
+ "attempted_at": "2026-12-25T23:21:41.553993+00:00",
  "source": "Upstox public instrument files",
  "expiries": [
   {
@@ -361,6 +361,12 @@
    "i": "nsecrude",
    "t": "Options",
    "d": "2027-02-10",
+   "listed": true
+  },
+  {
+   "i": "sensex",
+   "t": "Weekly options",
+   "d": "2027-02-11",
    "listed": true
   },
   {
