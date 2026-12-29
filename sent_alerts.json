@@ -39,9 +39,6 @@
     "30m": false,
     "detected": true
   },
-  "summary|daily|2026-12-22T00:00:00+00:00": {
-    "sent": true
-  },
   "summary|daily|2026-12-23T00:00:00+00:00": {
     "sent": true
   },
@@ -58,6 +55,9 @@
     "sent": true
   },
   "summary|daily|2026-12-28T00:00:00+00:00": {
+    "sent": true
+  },
+  "summary|daily|2026-12-29T00:00:00+00:00": {
     "sent": true
   }
 }
