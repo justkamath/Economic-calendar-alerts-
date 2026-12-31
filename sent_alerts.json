@@ -1,9 +1,4 @@
 {
-  "JPY|BOJ Gov Ueda Speaks|2026-12-24T01:05:00+00:00": {
-    "1h": false,
-    "30m": true,
-    "detected": true
-  },
   "JPY|Tokyo Core CPI y/y|2026-12-24T23:30:00+00:00": {
     "1h": false,
     "30m": false,
@@ -13,9 +8,6 @@
     "1h": false,
     "30m": false,
     "detected": true
-  },
-  "summary|daily|2026-12-24T00:00:00+00:00": {
-    "sent": true
   },
   "summary|daily|2026-12-25T00:00:00+00:00": {
     "sent": true
