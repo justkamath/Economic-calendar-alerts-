@@ -1,9 +1,4 @@
 {
-  "JPY|Tokyo Core CPI y/y|2026-12-24T23:30:00+00:00": {
-    "1h": false,
-    "30m": false,
-    "detected": true
-  },
   "USD|FOMC Meeting Minutes|2026-12-30T19:00:00+00:00": {
     "1h": false,
     "30m": false,
@@ -28,6 +23,9 @@
     "sent": true
   },
   "summary|daily|2026-12-31T00:00:00+00:00": {
+    "sent": true
+  },
+  "summary|daily|2027-01-01T00:00:00+00:00": {
     "sent": true
   }
 }
