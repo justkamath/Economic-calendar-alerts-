@@ -1,44 +1,8 @@
 {
- "synced_at": "2026-12-31T10:40:30.361009+00:00",
- "attempted_at": "2026-12-31T10:40:30.361009+00:00",
+ "synced_at": "2027-01-01T12:03:11.263086+00:00",
+ "attempted_at": "2027-01-01T12:03:11.263086+00:00",
  "source": "Upstox public instrument files",
  "expiries": [
-  {
-   "i": "bankex",
-   "t": "Monthly futures & options",
-   "d": "2026-12-31",
-   "listed": true
-  },
-  {
-   "i": "gold",
-   "t": "Futures",
-   "d": "2026-12-31",
-   "listed": true
-  },
-  {
-   "i": "gold",
-   "t": "Options",
-   "d": "2026-12-31",
-   "listed": true
-  },
-  {
-   "i": "nsesilverm",
-   "t": "Futures",
-   "d": "2026-12-31",
-   "listed": true
-  },
-  {
-   "i": "sensex",
-   "t": "Monthly futures & options",
-   "d": "2026-12-31",
-   "listed": true
-  },
-  {
-   "i": "silver",
-   "t": "Futures",
-   "d": "2026-12-31",
-   "listed": true
-  },
   {
    "i": "goldm",
    "t": "Futures",
@@ -322,6 +286,12 @@
    "listed": true
   },
   {
+   "i": "sensex",
+   "t": "Weekly options",
+   "d": "2027-02-18",
+   "listed": true
+  },
+  {
    "i": "crude",
    "t": "Futures",
    "d": "2027-02-19",
@@ -553,6 +523,12 @@
    "i": "nsesilverm",
    "t": "Options",
    "d": "2027-03-24",
+   "listed": true
+  },
+  {
+   "i": "bankex",
+   "t": "Monthly futures & options",
+   "d": "2027-03-25",
    "listed": true
   },
   {
@@ -953,6 +929,12 @@
   },
   {
    "i": "gold",
+   "t": "Futures",
+   "d": "2027-06-30",
+   "listed": true
+  },
+  {
+   "i": "gold",
    "t": "Options",
    "d": "2027-06-30",
    "listed": true
@@ -1306,6 +1288,12 @@
    "listed": true
   },
   {
+   "i": "nsesilverm",
+   "t": "Options",
+   "d": "2027-12-24",
+   "listed": true
+  },
+  {
    "i": "banknifty",
    "t": "Monthly futures & options",
    "d": "2027-12-28",
@@ -1321,6 +1309,12 @@
    "i": "sensex",
    "t": "Monthly futures & options",
    "d": "2027-12-30",
+   "listed": true
+  },
+  {
+   "i": "nsesilverm",
+   "t": "Futures",
+   "d": "2027-12-31",
    "listed": true
   },
   {
